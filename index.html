@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Arsenal Drop</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%2315191f'/%3E%3Cpath d='M16 5 25 9v7c0 6-4 9-9 11-5-2-9-5-9-11V9Z' fill='none' stroke='%23d9ed57' stroke-width='2'/%3E%3C/svg%3E" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="noise"></div>
+    <main class="app">
+      <header class="topbar">
+        <button class="brand" id="homeButton" aria-label="Zur Sammlung">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 44 44">
+              <path d="M22 3 37 11v14c0 8-6 13-15 16C13 38 7 33 7 25V11Z" fill="none" stroke="currentColor" stroke-width="3"/>
+              <path d="m15 21 7-7 7 7-7 8Z" fill="currentColor"/>
+            </svg>
+          </span>
+          <span>ARSENAL <b>DROP</b></span>
+        </button>
+
+        <div class="wallet">
+          <div class="currency" title="Credits">
+            <span class="credit-icon">$</span>
+            <strong id="credits">1,240</strong>
+          </div>
+          <button class="profile" aria-label="Profil">
+            <span class="level">12</span>
+          </button>
+        </div>
+      </header>
+
+      <section class="hero" id="openView">
+        <div class="hero-copy">
+          <p class="eyebrow"><span></span> NEUE AUSGABE</p>
+          <h1>Waffen-Pack</h1>
+          <p class="subtitle">4 einzigartige Sammlerstücke freischalten</p>
+        </div>
+
+        <div class="pack-stage">
+          <div class="burst burst-a"></div>
+          <div class="burst burst-b"></div>
+          <div class="pack-wrap" id="packWrap">
+            <div class="pack-shadow"></div>
+            <div class="pack" id="pack">
+              <div class="pack-top">
+                <span>CLASSIFIED</span>
+              </div>
+              <div class="pack-body">
+                <div class="pack-stripes">
+                  <i></i><i></i><i></i>
+                </div>
+                <div class="pack-emblem">
+                  <svg viewBox="0 0 140 150" aria-hidden="true">
+                    <path d="M70 8 124 32v42c0 34-23 56-54 68C39 130 16 108 16 74V32Z" fill="#141b25" stroke="#7f8792" stroke-width="4"/>
+                    <path d="m47 63 23-24 23 24-23 27Z" fill="#d5dcbd"/>
+                    <path d="m70 39 23 24-23 27Z" fill="#879380"/>
+                  </svg>
+                </div>
+                <strong>TACTICAL</strong>
+                <small>ARSENAL SERIES 04</small>
+              </div>
+              <div class="pack-tape"><span>TOP SECRET</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="odds">
+          <div class="odds-title">
+            <span>CHANCE AUF SELTENHEIT</span>
+            <button class="info" aria-label="Mehr Informationen">i</button>
+          </div>
+          <div class="rarity-bars">
+            <div class="rarity common"><i></i><span>Gewöhnlich</span><b>60%</b></div>
+            <div class="rarity rare"><i></i><span>Selten</span><b>25%</b></div>
+            <div class="rarity epic"><i></i><span>Episch</span><b>12%</b></div>
+            <div class="rarity legendary"><i></i><span>Legendär</span><b>3%</b></div>
+          </div>
+        </div>
+
+        <button class="open-button" id="openButton">
+          <span>PACK ÖFFNEN</span>
+          <b>300</b>
+          <span class="button-credit">$</span>
+        </button>
+      </section>
+
+      <section class="reveal-view" id="revealView" aria-live="polite">
+        <button class="back-button" id="backButton" aria-label="Zurück">‹</button>
+        <p class="eyebrow reveal-eyebrow"><span></span> NEUE WAFFE</p>
+        <div class="reveal-card" id="revealCard"></div>
+        <button class="open-button keep-button" id="keepButton">ZUR SAMMLUNG</button>
+      </section>
+
+      <nav class="nav" aria-label="Hauptnavigation">
+        <button class="nav-item active" data-view="open">
+          <svg viewBox="0 0 24 24"><path d="M3 7h18v12H3zM7 7V5h10v2M3 11h18" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Pack</span>
+        </button>
+        <button class="nav-item" data-view="collection">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zm4 0V4h8v2M8 12h8M12 9v6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          <span>Sammlung</span>
+          <b id="collectionCount">0</b>
+        </button>
+      </nav>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
